@@ -1,0 +1,64 @@
+{% extends "adminbase.html" %}
+{% block body %}
+<div class="container" class="form-control"><br>
+    <form action="{{url_for('add_product')}}" method="POST" enctype="multipart/form-data">
+    <h2>Add Product</h2><br>
+    <div class="row">
+        <div class="col-sm-3">
+            <label>Product Name<span>*</span></label>
+            <input type="text" name="product_name" class="form-control" placeholder="Enter product name" required>
+        </div>
+        <div class="col-sm-3">
+            <label>Price<span>*</span></label>
+            <input type="text" name="product_price" class="form-control" placeholder="Enter price" required>
+
+        </div>
+       <div class="col-sm-3">
+            <label>Size:</label>
+            <input type="number" name="product_size" class="form-control" placeholder="Enter Size">
+        </div>
+       <div class="col-sm-3">
+            <label>Brand<span>*</span></label>
+            <input type="text" name="product_brand" class="form-control" placeholder="Enter brand" required>
+        </div>
+    </div>
+      <br>
+
+      <div class="row">
+        <div class="col-sm-12">
+            <label>Product image:</label>
+          <input type="file" name="product_image" class="form-control">
+        </div>
+      </div>
+    <br>
+
+  <div class="row">
+        <div class="col-sm-4">
+            <label>Category<span>*</span></label>
+            <select class="form-control" name="product_category">
+                <option>saree</option>
+                <option>tops</option>
+                <option>kurti</option>
+                <option>jeans</option>
+                <option>dress</option>
+            </select>
+        </div>
+        <div class="col-sm-4">
+            <label>Discount Price:</label>
+            <input type="number" name="product_discount" class="form-control" placeholder="Enter discount price">
+        </div>
+       <div class="col-sm-4">
+            <label>Color<span>*</span></label>
+            <input type="text" name="product_color" class="form-control" placeholder="Enter color" required>
+        </div>
+  </div><br>
+  <input type="Submit" name="btn" class="btn btn-primary" value="Add">
+    <input type="reset" name="btn" class="btn btn-danger" value="Cancel">
+    <br>
+    <br>
+    </form>
+</div>
+
+
+
+{% endblock %}

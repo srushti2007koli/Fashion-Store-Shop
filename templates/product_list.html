@@ -1,0 +1,59 @@
+{% extends "adminbase.html" %}
+{% block body %}
+
+<div class="container">
+    <h1>product list</h1><br>
+    <table class="table">
+  <thead>
+    <tr>
+      <th scope="col">ID</th>
+        <th scope="col">product_Name</th>
+      <th scope="col">product_price</th>
+      <th scope="col">product_size</th>
+        <th scope="col">product_brand</th>
+        <th scope="col">product_image</th>
+        <th scope="col">product_category</th>
+        <th scope="col">discount_price</th>
+        <th scope="col">color</th>
+        <th scope="col">Action</th>
+
+    </tr>
+  </thead>
+  <tbody>
+  {% for row in value %}
+    <tr>
+        <form action="{{url_for('update_product')}}" method="POST">
+
+         <th scope="row">{{row[0]}}</th>
+
+            <input type="hidden" name="pid" value="{{row[0]}}">
+            <td><input type="text" name="product_name" value="{{row[1]}}" class="form-control"></td>
+            <td><input type="text" name="pd_price" value="{{row[2]}}" class="form-control"></td>
+            <td><input type="text" name="pd_size" value="{{row[3]}}" class="form-control"></td>
+            <td><input type="text" name="pd_brand" value="{{row[4]}}" class="form-control"></td>
+            <td><input type="text" name="pd_image" value="{{row[5]}}" class="form-control"></td>
+            <td><input type="text" name="pd_category" value="{{row[6]}}" class="form-control"></td>
+            <td><input type="text" name="pd_dis_price" value="{{row[7]}}" class="form-control"></td>
+            <td><input type="text" name="pd_color" value="{{row[8]}}" class="form-control"></td>
+
+
+            <td>
+                <input type="submit" name="btn" value="Update" class="btn btn-success">
+            </td>
+     </form>
+
+
+        <form action="{{url_for('delete_product')}}" method="post">
+            <td><input type="submit" value="Delete" name="btn" class="btn btn-danger"></td>
+            <input type="hidden" name="pid" value="{{row[0]}}">
+
+
+        </form>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+
+
+{% endblock %}

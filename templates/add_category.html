@@ -1,0 +1,36 @@
+{% extends "adminbase.html" %}
+{% block body %}
+<div class="container"><br>
+    <form action="{{url_for('add_category')}}" method="POST" enctype="multipart/form-data">
+        <h2>Add Category</h2>
+    <div class="row">
+        <div class="col-sm-12">
+            <label>Category Name<span>*</span></label>
+            <input type="text" name="category_name" class="form-control" placeholder="Enter category name" required>
+        </div>
+    </div><br>
+
+    <div class="row">
+        <div class="col-sm-12">
+            <label>Category Image<span>*</span></label>
+            <input type="file" name="category_image" class="form-control" accept=".jpg,.jpeg,.png" required>
+        </div>
+    </div><br>
+
+    <div class="row">
+        <div class="col-sm-12">
+            <label>Category Description<span>*</span></label>
+            <textarea class="form-control" name="category_description" placeholder="Enter Description" required></textarea>
+        </div>
+    </div>
+        <br>
+
+    <input type="Submit" name="btn" class="btn btn-primary" value="Submit">
+    <input type="reset" name="btn" class="btn btn-danger" value="Cancel">
+    <br>
+    <br>
+    </form>
+ </div>
+<br>
+
+{% endblock %}

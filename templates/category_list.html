@@ -1,0 +1,236 @@
+{% extends "adminbase.html" %}
+{% block body %}
+
+
+<div class="container">
+
+<h1 class="heading">Our Fashion Collection</h1>
+
+
+<div class="row">
+
+
+{% for row in value %}
+
+
+<div class="col-md-4 mb-4">
+
+
+<div class="category-card">
+
+
+<img src="{{url_for('static',filename='uploads/'+row[2])}}">
+
+
+<h3>{{row[1]}}</h3>
+
+
+<a href="{{url_for('products',category=row[1])}}"
+class="view-btn">
+
+View Products
+
+</a>
+
+
+
+<form action="{{url_for('delete_category')}}" method="POST">
+
+<input type="hidden"
+name="cid"
+value="{{row[0]}}">
+
+
+<button class="delete-btn">
+
+Delete
+
+</button>
+
+
+</form>
+
+
+
+</div>
+
+
+</div>
+
+
+{% endfor %}
+
+
+</div>
+
+
+</div>
+
+
+
+<style>
+
+
+body{
+
+background: #e1dddd;
+
+}
+
+
+
+.heading{
+
+text-align:center;
+
+margin:40px;
+
+font-weight:800;
+
+color:#5a3a22;
+
+}
+
+
+
+.category-card{
+
+
+background: #ffffff;
+
+padding:30px;
+
+border-radius:20px;
+
+text-align:center;
+
+box-shadow:0 10px 25px rgba(90,58,34,0.15);
+
+transition:.4s;
+
+
+}
+
+
+
+.category-card:hover{
+
+transform:translateY(-12px);
+
+}
+
+
+
+.category-card img{
+
+
+height:180px;
+
+width:180px;
+
+object-fit:cover;
+
+border-radius:15px;
+
+
+}
+
+
+
+.category-card h3{
+
+
+margin-top:20px;
+
+color: #750c3b;
+
+font-weight:700;
+
+
+}
+
+.category-card p{
+
+
+color: #f8ebeb;
+
+height:50px;
+
+
+}
+
+
+
+.view-btn,
+.delete-btn{
+
+
+width:90%;
+
+padding:12px;
+
+border:none;
+
+border-radius:30px;
+
+margin-top:10px;
+
+color: #faf3f3;
+
+font-weight:bold;
+
+text-decoration:none;
+
+display:inline-block;
+
+
+}
+
+
+
+.view-btn{
+
+
+background: #4e2c12;
+
+
+}
+
+
+
+.delete-btn{
+
+
+background: #731910;
+
+
+}
+.heading{
+
+text-align:center;
+margin:40px auto;
+font-weight:800;
+color: #61330f;
+
+background: #f3eff1;
+
+padding:15px 40px;
+
+border-radius:50px;
+
+width:fit-content;
+
+box-shadow:0 20px 40px rgba(0,0,0,0.15);
+}
+.category-card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:0 20px 40px rgba(0,0,0,0.25);
+
+}
+
+</style>
+
+
+{% endblock %}

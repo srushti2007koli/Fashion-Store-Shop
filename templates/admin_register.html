@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>admin register</title>
+    <link rel="stylesheet" href="{{url_for('static',filename='bootstrap.min.css')}}">
+<style>
+        .container{
+            border:2px solid black;
+        }
+        span{
+      color:red;
+    }
+    </style>
+</head>
+<body>
+<div class="container"><br>
+    <form action="{{url_for('admin_register')}}" method="POST">
+    <h1>Admin Register</h1><br>
+    <div class="row">
+        <div class="col-sm-12">
+            <label>Name<span>*</span></label>
+            <input type="text" class="form-control" placeholder="Enter name" name="name" required>
+        </div>
+    </div><br>
+
+    <div class="row">
+        <div class="col-sm-12">
+            <label>Address:</label>
+            <textarea class="form-control" placeholder="address" name="add"></textarea>
+        </div>
+    </div><br>
+
+  <div class="row">
+        <div class="col-sm-6">
+            <label>Email<span>*</span></label>
+          <input type="email" class="form-control" placeholder="Enter email" name="email" required>
+        </div>
+
+     <div class="col-sm-6">
+          <label>Contact_No:</label>
+          <input type="number" class="form-control" placeholder="Enter Contact_no" name="contact">
+     </div>
+  </div>
+  <br>
+
+  <div class="row">
+        <div class="col-sm-12">
+            <label>Password<span>*</span></label>
+          <input type="text" class="form-control" placeholder="Enter Contact_no" name="pass" required>
+        </div>
+    </div><br>
+
+        <input type="submit" class="btn btn-primary" value="Register">
+        <input type="reset" class="btn btn-danger" value="cancel">
+    <br><br>
+    </form>
+</div>
+
+</body>
+</html>

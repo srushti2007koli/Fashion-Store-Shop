@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>My Orders</title>
+    <link rel="stylesheet" href="{{url_for('static',filename='bootstrap.min.css')}}">
+
+```
+<style>
+    body{
+        background:#f8f5f2;
+    }
+
+    .order-box{
+        background:white;
+        border-radius:20px;
+        padding:30px;
+        margin-top:40px;
+        box-shadow:0 10px 25px rgba(0,0,0,.1);
+    }
+
+    .title{
+        text-align:center;
+        font-weight:bold;
+        color:#c44569;
+        margin-bottom:30px;
+    }
+
+    .table{
+        border-radius:15px;
+        overflow:hidden;
+    }
+
+    .table thead{
+        background:linear-gradient(135deg,#ff6b9d,#c44569);
+        color:white;
+    }
+
+    .table tbody tr:hover{
+        background:#fff0f5;
+        transition:.3s;
+    }
+
+    .badge-payment{
+        background:#28a745;
+        color:white;
+        padding:8px 15px;
+        border-radius:20px;
+        font-size:14px;
+    }
+
+    .order-icon{
+        font-size:50px;
+        text-align:center;
+        display:block;
+        margin-bottom:10px;
+    }
+</style>
+```
+
+</head>
+
+<body>
+
+<div class="container">
+
+```
+<div class="order-box">
+
+    <span class="order-icon">📦</span>
+
+    <h2 class="title">My Orders</h2>
+
+    <table class="table table-hover text-center">
+
+        <thead>
+            <tr>
+                <th>Order ID</th>
+                <th>Product Name</th>
+                <th>Price</th>
+                <th>Payment Method</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+        {% for row in value %}
+
+        <tr>
+            <td>#{{ row[0] }}</td>
+            <td>{{ row[1] }}</td>
+            <td>₹{{ row[2] }}</td>
+            <td>
+                <span class="badge-payment">
+                    {{ row[3] }}
+                </span>
+            </td>
+        </tr>
+
+        {% endfor %}
+
+        </tbody>
+
+    </table>
+
+</div>
+```
+
+</div>
+
+</body>
+</html>

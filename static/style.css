@@ -1,0 +1,581 @@
+body{
+    background:#f8f5f2;
+    font-family:Arial,sans-serif;
+}
+
+/* HERO */
+
+.hero-content{
+    color:white;
+}
+
+.hero-content h1{
+    font-size:70px;
+    font-weight:bold;
+}
+
+.hero-content p{
+    font-size:22px;
+}
+
+.btn-shop{
+
+    background:#c9a227;
+
+    color:white;
+
+    padding:15px 35px;
+
+    text-decoration:none;
+
+    border-radius:40px;
+}
+
+/* TITLE */
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+/* OFFER */
+
+.offer{
+
+    background:#1e1e1e;
+
+    color:white;
+
+    text-align:center;
+
+    padding:60px;
+}
+
+/* FOOTER */
+
+.footer{
+
+    background:white;
+
+    text-align:center;
+
+    padding:30px;
+}
+
+
+.hero-tag{
+    background:#c9a227;
+    color:white;
+    padding:10px 20px;
+    border-radius:30px;
+}
+
+.hero-content h1{
+    font-size:70px;
+    font-weight:bold;
+    margin-top:20px;
+}
+
+
+.offer{
+    background:#111;
+    color:white;
+    padding:80px;
+    text-align:center;
+}
+
+.offer-box h1{
+    font-size:60px;
+}
+
+.footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+.navbar{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.cart-float{
+
+position:fixed;
+
+bottom:20px;
+
+right:20px;
+
+background:#111;
+
+color:white;
+
+padding:15px;
+
+border-radius:50%;
+
+font-size:25px;
+
+text-decoration:none;
+
+z-index:9999;
+
+}
+
+.custom-navbar{
+
+background:linear-gradient(
+135deg,
+#ff6b9d,
+#c44569
+);
+
+padding:15px 0;
+
+box-shadow:0 5px 15px rgba(0,0,0,.2);
+
+position:sticky;
+
+top:0;
+
+z-index:1000;
+}
+
+.navbar-brand{
+
+color:white !important;
+
+font-size:28px;
+
+font-weight:bold;
+
+letter-spacing:1px;
+}
+
+.nav-link{
+
+color:white !important;
+
+font-size:18px;
+
+margin-left:15px;
+
+transition:.3s;
+}
+
+.nav-link:hover{
+
+color:#ffeaa7 !important;
+
+transform:translateY(-2px);
+}
+
+.cart-btn {
+
+    background: white;
+
+    color: #0b0406;
+
+    padding: 8px 15px;
+
+    border-radius: 25px;
+
+    font-weight: bold;
+}
+
+
+.hero-tag{
+
+    background:rgba(255,255,255,.2);
+
+    backdrop-filter:blur(10px);
+
+    padding:10px 20px;
+
+    border-radius:30px;
+
+    font-size:14px;
+
+    letter-spacing:2px;
+}
+
+.hero-content h1{
+
+    font-size:80px;
+
+    font-weight:800;
+
+    margin-top:20px;
+
+    text-shadow:0 5px 20px rgba(0,0,0,.4);
+}
+
+.hero-content p{
+
+    font-size:22px;
+
+    margin:25px 0;
+}
+
+.hero-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+}
+
+
+.scroll-down{
+    position:absolute;
+    bottom:30px;
+    left:50%;
+    transform:translateX(-50%);
+    color:white;
+    animation:bounce 1.5s infinite;
+}
+
+@keyframes bounce{
+    0%,100%{transform:translate(-50%,0);}
+    50%{transform:translate(-50%,-10px);}
+}
+
+
+.view-btn{
+    display:inline-block;
+    padding:12px 28px;
+    background:linear-gradient(135deg,#ff6b9d,#c44569);
+    color:white;
+    text-decoration:none;
+    border-radius:50px;
+    font-weight:600;
+    margin-top:10px;
+    box-shadow:0 8px 20px rgba(196,69,105,.4);
+    transition:all .4s ease;
+}
+
+.view-btn:hover{
+    color:white;
+    transform:translateY(-5px);
+    box-shadow:0 12px 25px rgba(196,69,105,.6);
+}
+
+.view-btn::after{
+    content:" →";
+}
+
+.hero{
+    height:75vh;
+    background:linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.45)),
+    url('/static/uploads/banner.jpg');
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero-content h1{
+    color:white;
+    font-size:70px;
+    font-weight:bold;
+}
+
+.hero-content p{
+    color:white;
+    font-size:22px;
+}
+
+.signup-btn{
+    background:#ff4d6d;
+    color:white !important;
+    padding:10px 24px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+    display:inline-block;
+    transition:0.3s;
+}
+
+.signup-btn:hover{
+    background:#c9184a;
+    color:white !important;
+    transform:scale(1.05);
+}
+.btn-shop{
+    font-weight: bold;
+}
+
+.category-card{
+    text-align:center;
+    background:transparent;
+    border:none;
+    box-shadow:none;
+}
+
+.category-img{
+    width:200px;
+    height:200px;
+    border-radius:50%;
+    object-fit:cover;
+    margin:auto;
+    display:block;
+    transition:0.4s;
+}
+
+.category-img:hover{
+    transform:scale(1.1);
+
+}
+
+.category-card h4{
+    margin-top:15px;
+    font-size:22px;
+    font-weight:600;
+    color:#333;
+}
+
+.section-title{
+    margin-top:15px;
+    font-size:35px;
+    font-weight:600;
+    color:#333;
+}
+
+.buy-btn{
+    display:inline-block;
+    background: #6b07a8;
+    color:white;
+    padding:10px 20px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+    margin-top:10px;
+    margin-left:5px;
+    transition:.3s;
+}
+
+.buy-btn{
+    background: #ae0397;
+    color:white;
+}
+
+.add-btn{
+    background: white;
+    border:purple;
+}
+
+.buy-btn{
+    background: #9902a3;
+    color:white;
+    padding:12px 25px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.search-box{
+    width:250px;
+    border-radius:25px;
+    border:none;
+    padding:8px 15px;
+}
+
+.search-btn{
+    border-radius:25px;
+    margin-left:5px;
+}
+
+body{
+    background:#f8f5f2;
+}
+
+.checkout-card{
+    width:450px;
+    margin:40px auto;
+    background:white;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.1);
+}
+
+.checkout-img{
+    width:180px;
+    height:180px;
+    object-fit:cover;
+    border-radius:15px;
+    display:block;
+    margin:auto;
+}
+
+.product-name{
+    text-align:center;
+    font-size:28px;
+    font-weight:bold;
+    margin-top:15px;
+}
+
+.price{
+    text-align:center;
+    color:green;
+    font-size:32px;
+    font-weight:bold;
+}
+.custom-navbar{
+    background:linear-gradient(90deg,#ff5f9e,#d9467a);
+    padding:15px 0;
+}
+
+.navbar-brand{
+    color:white;
+    font-size:34px;
+    font-weight:bold;
+}
+
+.navbar-brand:hover{
+    color:white;
+}
+
+.nav-link{
+    color:black !important;
+    font-size:20px;
+    margin-left:10px;
+    transition:.3s;
+    font-weight: bold;
+}
+
+.nav-link:hover{
+    color:#ffe082 !important;
+}
+
+.dropdown-menu{
+    border-radius:12px;
+}
+
+.form-control{
+    width:280px;
+}
+
+.btn-warning{
+    font-weight:bold;
+}
+
+.btn-light{
+    font-weight:bold;
+}
+
+.navbar-brand{
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.logo{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;      /* Makes the logo circular */
+    object-fit: cover;
+    border: 2px solid #ff69b4;
+    margin-right: 10px;
+}
+
+.brand-name{
+    font-size: 32px;
+    font-family: "Times New Roman", serif;
+    font-weight: bold;
+    color: black;
+}
+.contact-section{
+    background:#fff5f8;
+}
+
+.contact-card{
+    background:#fff;
+    border-radius:15px;
+    padding:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:.3s;
+    height:100%;
+}
+
+.contact-card:hover{
+    transform:translateY(-5px);
+}
+
+.contact-card i{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.fa-envelope{color:#EA4335;}
+.fa-phone{color:#0d6efd;}
+.fa-location-dot{color:#dc3545;}
+.fa-whatsapp{color:#25D366;}
+.fa-instagram{color:#E4405F;}
+.fa-facebook{color:#1877F2;}
+
+.contact-card p{
+    font-size:14px;
+    margin:0;
+}
+.slider-img{
+    height:550px;
+    object-fit:cover;
+    border-radius:15px;
+}
+.navbar-brand{
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.logo{
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;      /* Makes the logo circular */
+    object-fit: cover;
+    border: 2px solid #ff69b4;
+    margin-right: 10px;
+}
+
+.brand-name{
+    font-size: 32px;
+    font-family: "Times New Roman", serif;
+    font-weight: bold;
+    color: black;
+}
+.contact-card i{
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+.fa-envelope{
+    color:#EA4335;
+}
+
+.fa-phone{
+    color:#0d6efd;
+}
+
+.fa-location-dot{
+    color:#dc3545;
+}
+
+.fa-whatsapp{
+    color:#25D366;
+}
+
+.fa-instagram{
+    color:#E4405F;
+}
+
+.fa-facebook{
+    color:#1877F2;
+}

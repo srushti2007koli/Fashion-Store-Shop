@@ -1,0 +1,103 @@
+{% extends "userbase.html" %}
+{% block body %}
+<style>
+
+.card{
+    border-radius:20px;
+    overflow:hidden;
+    transition:0.4s ease;
+}
+
+.card:hover{
+    transform:translateY(-15px);
+    box-shadow:0 15px 35px rgba(0,0,0,0.25);
+}
+
+
+/* Image effect */
+.product-img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+    transition:0.5s ease;
+}
+
+.card:hover .product-img{
+    transform:scale(1.1);
+}
+
+
+/* Text effect */
+.card-title{
+    transition:0.3s;
+}
+
+.card:hover .card-title{
+    color:#ff4081;
+}
+
+
+/* Button effect */
+.btn-primary{
+    border-radius:25px;
+    transition:0.3s;
+}
+
+.btn-primary:hover{
+    transform:scale(1.1);
+    letter-spacing:1px;
+}
+
+</style>
+
+<div class="container mt-4">
+    <div class="row">
+
+        {% for row in products %}
+
+        <div class="col-md-4 mb-4">
+            <div class="card shadow">
+
+                <img src="{{ url_for('static', filename='uploads/' + row[5]) }}"
+                     class="card-img-top"
+                     height="400">
+
+                <div class="card-body">
+
+                    <h4>{{ row[1] }}</h4>
+
+                    <p><b>Price:</b> ₹{{ row[2] }}</p>
+
+                    <a href="{{ url_for('add_to_cart', id=row[0]) }}"
+                       class="btn btn-outline-secondary">
+                       🛒 Add To Cart
+                    </a>
+
+                    <a href="{{ url_for('checkout', id=row[0]) }}" class="buy-btn"> ❯❯ Buy Now </a>
+
+
+
+
+                </div>
+
+            </div>
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+</div>
+{% if products %}
+
+    <!-- Products Loop -->
+
+{% else %}
+
+<h3 class="text-center text-danger mt-5">
+    No Products Found 😔
+</h3>
+
+{% endif %}
+
+{% endblock %}
